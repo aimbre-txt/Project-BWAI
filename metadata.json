@@ -1,0 +1,6 @@
+{
+  "name": "LuminaPlanner",
+  "description": "LuminaPlanner - Aplikasi pengelolaan waktu terintegrasi dengan jadwal sholat, pelacak energi & mood cerdas AI, pengelolaan tugas, catatan, dan Google Calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
